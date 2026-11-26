@@ -322,7 +322,8 @@ Cadence change, 04/11/2026: from the week of 09/11 the weekly cadence is Tuesday
 - Jul 2026 (Thu 30/07) — [trade not recorded here]
 - Ago / Set 2026 — [trade not recorded here]
 - Thu 29/10/2026 — Encanador (Guaratinguetá)
-- Next: last Thursday of November (26/11/2026), a different trade
+- Thu 26/11/2026 — Marido de Aluguel (Guaratinguetá, LinkedIn)
+- Next: last Thursday of December (31/12/2026), a different trade
 - Decision 09/10/2026: Ian cannot recall the last trade, so do not ask again. Pick the 29/10 trade by thinnest supply or by GSC/GA4 demand data, otherwise any trade. Log the chosen trade here once posted.
 
 **Friday trust-angle log**
@@ -346,6 +347,7 @@ Cadence change, 04/11/2026: from the week of 09/11 the weekly cadence is Tuesday
 - 04/11/2026 — Marido de Aluguel ("marido ou especialista")
 - 11/11/2026 — Encanador (vazamento escondido)
 - 18/11/2026 — Ar-condicionado (manutenção)
+- 25/11/2026 — Encanador (temporal e goteira)
 
 **Thursday Story log**
 - 05/11/2026 — Eletricista (ventania)
@@ -358,7 +360,8 @@ Cadence change, 04/11/2026: from the week of 09/11 the weekly cadence is Tuesday
 - Tue 03/11/2026 — Jacareí (Ar-Condicionado)
 - Tue 10/11/2026 — Taubaté (Marido de Aluguel)
 - Tue 17/11/2026 — Pindamonhangaba (Marido de Aluguel)
-- Next: Guaratinguetá 24/11 (Aparecida already used on Monday)
+- Tue 24/11/2026 — Guaratinguetá (Chaveiro)
+- Next: Aparecida 01/12
 
 **City-led full post log** (October)
 - Mon 12/10/2026 — Aparecida · Chaveiro (`chaveiro-aparecida-oct12`)
