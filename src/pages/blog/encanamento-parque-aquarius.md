@@ -3,7 +3,7 @@ layout: ../../layouts/ContentLayout.astro
 title: "Encanamento no Aquarius: Guia para Moradores SJC"
 description: "Vazamento no apartamento? Saiba quem paga a conta (proprietário ou inquilino) e como resolver emergências hidráulicas no Parque Residencial Aquarius, SJC."
 date: "2026-01-07T10:00:00-03:00"
-dateModified: "2026-05-19T10:00:00-03:00"
+dateModified: "2026-11-30T19:38:00-03:00"
 author:
   name: "Equipe Serviços Urgentes"
   url: "https://servicosurgentes.com/sobre/"
@@ -29,7 +29,7 @@ faqSchema:
     answer: "Visita técnica diagnóstica: R$ 100-180. Reparos comuns: troca de registro R$ 150-300, reparo de vazamento R$ 200-500, troca de válvula redutora de pressão R$ 400-800. Atendimentos noturnos e finais de semana têm acréscimo de 30-50%. Sempre solicite orçamento antes de autorizar o serviço."
 ---
 
-Se você está com um **vazamento ativo agora**, vá direto para a seção de [encanadores verificados no Aquarius](#encanadores-verificados-no-parque-residencial-aquarius) ou acesse o [guia de emergência para cano estourado](/emergencias/cano-estourado-sjc/). Profissionais com atendimento 24h estão disponíveis na região.
+Se você está com um **vazamento ativo agora**, vá direto para a seção de [encanadores no Aquarius](#encanadores-no-parque-residencial-aquarius) ou acesse o [guia de emergência para cano estourado](/emergencias/cano-estourado-sjc/). Profissionais com atendimento 24h estão disponíveis na região.
 
 O Parque Residencial Aquarius é o coração pulsante da zona sul de São José dos Campos. Com sua alta densidade de edifícios de alto padrão e uma população vibrante, é também um dos bairros com maior volume de chamados para serviços de manutenção — especialmente **hidráulica**.
 
@@ -249,19 +249,13 @@ Cada bairro tem desafios hidráulicos específicos.
 
 ---
 
-## 🔧 Encanadores Verificados no Parque Residencial Aquarius
+## 🔧 Encanadores no Parque Residencial Aquarius
 
-Os profissionais abaixo atendem o Aquarius com regularidade e têm experiência em edifícios de alto padrão com válvulas redutoras de pressão, tubulações PEX e exigências de condomínio (EPIs, seguro, cadastro na portaria).
+Os encanadores do diretório que atendem o Aquarius estão na página do bairro, cada um com a nota e o número de avaliações do Google. Antes de contratar, confirme o valor da visita e se o profissional atende condomínio.
 
-**Tuba Faz Tudo — Serviços Hidráulicos** · ⭐ 4,8 · Zona Oeste / Aquarius  
-📞 Disponível via diretório · Especialidade: caça-vazamento eletrônico e reparo em prumadas
+💡 **Como agendar em condomínio fechado:** ao contatar o profissional, informe o nome do condomínio (ex: Sunset Park, Aquarius Resort, Central Park). Alguns condomínios do Aquarius exigem cadastro prévio do prestador na portaria. Pergunte se ele já é cadastrado.
 
-**Reparos Hidráulicos SJC** · ⭐ 4,6 · Cobertura Zona Oeste  
-📞 Disponível via diretório · Especialidade: válvula redutora de pressão e flexíveis
-
-> 💡 **Como agendar em condomínio fechado:** Ao contatar o profissional, informe o nome do condomínio (ex: Sunset Park, Aquarius Resort, Central Park). Muitos condomínios no Aquarius exigem cadastro prévio do prestador na portaria com até 24h de antecedência — pergunte ao profissional se ele já é cadastrado.
-
-👉 **[Ver todos os encanadores verificados no Aquarius →](/servicos/encanador/parque-residencial-aquarius/)**
+👉 [Ver os encanadores do Aquarius →](https://servicosurgentes.com/servicos/encanador/parque-residencial-aquarius/)
 
 [⬆️ Voltar ao topo](#inicio)
 
