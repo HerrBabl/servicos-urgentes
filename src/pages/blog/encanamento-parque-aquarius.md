@@ -3,7 +3,7 @@ layout: ../../layouts/ContentLayout.astro
 title: "Encanamento no Aquarius: Guia para Moradores SJC"
 description: "Vazamento no apartamento? Saiba quem paga a conta (proprietário ou inquilino) e como resolver emergências hidráulicas no Parque Residencial Aquarius, SJC."
 date: "2026-01-07T10:00:00-03:00"
-dateModified: "2026-11-30T19:38:00-03:00"
+dateModified: "2026-11-30T19:49:00-03:00"
 author:
   name: "Equipe Serviços Urgentes"
   url: "https://servicosurgentes.com/sobre/"
@@ -266,10 +266,9 @@ Os encanadores do diretório que atendem o Aquarius estão na página do bairro,
 Não espere o vazamento atingir o apartamento de baixo. Se você identificou algum dos problemas acima, aja agora.
 
 **Todos os encanadores listados no Serviços Urgentes:**
-✅ Experiência em edifícios de alto padrão
-✅ Conhecem as exigências de condomínios (seguros, EPIs)
-✅ Avaliação 4+ estrelas de moradores de SJC
-✅ Disponibilidade 24h para emergências
+✅ Nota 4+ no Google, com 10 ou mais avaliações
+✅ Atendimento no local confirmado
+✅ Selecionados à mão; ninguém paga por posição
 
 👉 **[Encontre Encanador Verificado no Aquarius →](/servicos/encanador/)**
 
