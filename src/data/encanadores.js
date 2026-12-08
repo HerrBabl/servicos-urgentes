@@ -1,4 +1,4 @@
-// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Other cities not yet refreshed.
+// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Rows below the 4+ stars / 10+ reviews bar were removed on 2026-12-08; the other cities' counts are not yet refreshed.
 export const encanadores = [
   {
     "business_name": "Torres Manutenção",
@@ -563,23 +563,6 @@ export const encanadores = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512996230553"
-  },
-  {
-    "business_name": "AeE Encanamentos",
-    "phone_number": "12991750164",
-    "star_rating": 5,
-    "total_reviews": 1,
-    "address": "Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Encanador",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512991750164"
   },
   {
     "business_name": "MVR Soluções Hidráulicas",
