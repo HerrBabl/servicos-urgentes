@@ -1,4 +1,4 @@
-// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; Guaratinguetá refreshed on 2026-12-08. Stale counts make the directory look outdated to AI answer engines. Other cities not yet refreshed.
+// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; Guaratinguetá refreshed on 2026-12-08. Stale counts make the directory look outdated to AI answer engines. Rows below the 4+ stars / 10+ reviews bar were removed on 2026-12-08; the other cities' counts are not yet refreshed.
 export const chaveiros = [
   {
     "business_name": "Chaveiro & Cia Unidade Tauste",
@@ -1109,23 +1109,6 @@ export const chaveiros = [
     "whatsapp": "https://wa.me/5512991079206"
   },
   {
-    "business_name": "CHAVEIRO MOGNO",
-    "phone_number": "12988559035",
-    "star_rating": 5,
-    "total_reviews": 2,
-    "address": "cond.mogno estacionamento - Av: Antonio Fernandes, 243 - Bem viver, Pindamonhangaba - SP, 12423-449",
-    "neighborhood": "Bem Viver",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Chaveiro",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512988559035"
-  },
-  {
     "business_name": "Jackson Chaveiro 24 Hs",
     "phone_number": "12992111380",
     "star_rating": 4.9,
@@ -1175,23 +1158,6 @@ export const chaveiros = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/551236488533"
-  },
-  {
-    "business_name": "Chaveiro & Ferragens Liberdade",
-    "phone_number": "1236424040",
-    "star_rating": 0,
-    "total_reviews": 0,
-    "address": "R. Cap. José Martiniano Viêira Ferraz, 305, Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Chaveiro",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/551236424040"
   },
   {
     "business_name": "Chaveiro Jorginho",
@@ -1414,23 +1380,6 @@ export const chaveiros = [
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/551231339407",
     "note": "Hardware/locksmith supply store with locksmith services - one negative review re: no invoice issued; included as it has genuine locksmith category tag and strong review count"
-  },
-  {
-    "business_name": "Chaveiro São Roque",
-    "phone_number": "12991283788",
-    "star_rating": 5.0,
-    "total_reviews": 7,
-    "address": "Av. Zezé Valadão, 390, Aparecida - SP, 12573-242",
-    "neighborhood": "São Roque",
-    "city": "Aparecida",
-    "website": "N/A",
-    "service_type": "Chaveiro",
-    "is_24h": false,
-    "last_updated": "2026-09-29",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512991283788"
   },
   {
     "business_name": "Chaveiro Ponte Alta",
