@@ -1,4 +1,4 @@
-// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Other cities not yet refreshed.
+// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Rows below the 4+ stars / 10+ reviews bar were removed on 2026-12-08; the other cities' counts are not yet refreshed.
 export const ar_condicionado = [
   {
     "business_name": "Cold Vale ar condicionado",
@@ -921,40 +921,6 @@ export const ar_condicionado = [
     "whatsapp": "https://wa.me/5512991470616"
   },
   {
-    "business_name": "JL Clima Refrigeração e Elétrica",
-    "phone_number": "12988878880",
-    "star_rating": 5,
-    "total_reviews": 1,
-    "address": "Av. Dr. José Augusto Mesquita, 48, Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512988878880"
-  },
-  {
-    "business_name": "Ls refrigeração e climatização",
-    "phone_number": "12988880892",
-    "star_rating": 5,
-    "total_reviews": 2,
-    "address": "R. Ameixeira, Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512988880892"
-  },
-  {
     "business_name": "Fox Clima Ar Condicionado",
     "phone_number": "1235228029",
     "star_rating": 4.9,
@@ -987,23 +953,6 @@ export const ar_condicionado = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512982081106"
-  },
-  {
-    "business_name": "AK Climatização & Ar Condicionado",
-    "phone_number": "12991826937",
-    "star_rating": 5,
-    "total_reviews": 5,
-    "address": "R. Campo Grande, 35 - ap 11 - Terra dos ipês 1, Pindamonhangaba - SP, 12443-450",
-    "neighborhood": "Terra dos Ipês",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512991826937"
   },
   {
     "business_name": "Manutex - Ar Condicionado e Refrigeração",
@@ -1074,23 +1023,6 @@ export const ar_condicionado = [
     "whatsapp": "https://wa.me/5512991087173"
   },
   {
-    "business_name": "ECCO Ar Condicionado | Ambientes Climatizados",
-    "phone_number": "12974060554",
-    "star_rating": 5,
-    "total_reviews": 1,
-    "address": "R. Pedro Correard, 435, Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512974060554"
-  },
-  {
     "business_name": "4M HVAC",
     "phone_number": "12997244424",
     "star_rating": 5,
@@ -1106,23 +1038,6 @@ export const ar_condicionado = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512997244424"
-  },
-  {
-    "business_name": "Central Fria",
-    "phone_number": "12992520317",
-    "star_rating": 5,
-    "total_reviews": 3,
-    "address": "Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512992520317"
   },
   {
     "business_name": "Go Tech Soluções Tecnológicas",
@@ -1276,40 +1191,6 @@ export const ar_condicionado = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/551231251657"
-  },
-  {
-    "business_name": "Iniciar Ar Condicionado",
-    "phone_number": "1231257402",
-    "star_rating": 4.5,
-    "total_reviews": 4,
-    "address": "R. Ítalo Cipro, 636 - Parque Res. Beira Rio, Guaratinguetá - SP, 12517-580",
-    "neighborhood": "Parque Res. Beira Rio",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": false,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/551231257402"
-  },
-  {
-    "business_name": "WR Refrigeração e elétrica em geral",
-    "phone_number": "12992403707",
-    "star_rating": 5.0,
-    "total_reviews": 3,
-    "address": "R. Antônio Teixeira de Souza, 279 - Beira Rio II, Guaratinguetá - SP, 12517-650",
-    "neighborhood": "Beira Rio II",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Ar condicionado",
-    "is_24h": true,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512992403707"
   },
   {
     "business_name": "RB Engenharia Elétrica",
