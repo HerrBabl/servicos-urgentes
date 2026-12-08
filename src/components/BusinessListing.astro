@@ -35,7 +35,7 @@ const uniqueNeighborhoods = [...new Set(businesses.map(b => b.neighborhood).filt
 
     <div class="inline-flex items-center bg-blue-50 text-blue-700 px-4 py-2 rounded-full text-sm font-medium">
       <span class="mr-2">✓</span>
-      {businesses.length} profissionais verificados com 4+ estrelas
+      {businesses.length} {businesses.length === 1 ? 'profissional verificado' : 'profissionais verificados'} com 4+ estrelas
     </div>
   </div>
 
@@ -73,7 +73,7 @@ const uniqueNeighborhoods = [...new Set(businesses.map(b => b.neighborhood).filt
   </div>
 
   <div class="mb-6 text-gray-500 text-sm">
-    Mostrando <span id="resultCount" class="font-bold text-gray-900">{businesses.length}</span> resultados
+    Mostrando <span id="resultCount" class="font-bold text-gray-900">{businesses.length}</span> {businesses.length === 1 ? 'resultado' : 'resultados'}
   </div>
 
   <div id="businessGrid" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-service={service} data-city={city}>
@@ -347,7 +347,12 @@ const uniqueNeighborhoods = [...new Set(businesses.map(b => b.neighborhood).filt
         }
       });
 
-      if (resultCount) resultCount.textContent = visibleCount.toString();
+      if (resultCount) {
+        resultCount.textContent = visibleCount.toString();
+        // The word after the number is a plain text node; keep its number agreement in step.
+        const label = resultCount.nextSibling;
+        if (label) label.textContent = visibleCount === 1 ? ' resultado' : ' resultados';
+      }
       
       if (visibleCount === 0) {
         noResults?.classList.remove('hidden');
