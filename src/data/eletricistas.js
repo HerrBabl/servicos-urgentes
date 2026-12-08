@@ -1,4 +1,4 @@
-// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Other cities not yet refreshed.
+// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Rows below the 4+ stars / 10+ reviews bar were removed on 2026-12-08; the other cities' counts are not yet refreshed.
 export const eletricistas = [
   {
     "business_name": "SOS Eletricista 24 horas Residencial SJC",
@@ -1210,23 +1210,6 @@ export const eletricistas = [
     "whatsapp": "https://wa.me/5512991220513"
   },
   {
-    "business_name": "OTF Eletricista Industrial, comercial e residencial",
-    "phone_number": "12991001051",
-    "star_rating": 5,
-    "total_reviews": 8,
-    "address": "R. Ciro Valentine, 150 - Ouro Verde, Pindamonhangaba - SP, 12412-240",
-    "neighborhood": "Ouro Verde",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512991001051"
-  },
-  {
     "business_name": "Eletricista Tatu Instalações e Manutenções Elétricas",
     "phone_number": "12988081619",
     "star_rating": 4.8,
@@ -1363,23 +1346,6 @@ export const eletricistas = [
     "whatsapp": "https://wa.me/5512997570828"
   },
   {
-    "business_name": "W M Manutenções Elétricas",
-    "phone_number": "12992194961",
-    "star_rating": 5,
-    "total_reviews": 4,
-    "address": "Rua Engenheiro José Nicola Mutarelli, 301, Pindamonhangaba - SP",
-    "neighborhood": "N/A",
-    "city": "Pindamonhangaba",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": false,
-    "last_updated": "2026-09-15",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512992194961"
-  },
-  {
     "business_name": "Eletricista Luiz Felipe",
     "phone_number": "12982351656",
     "star_rating": 5.0,
@@ -1431,40 +1397,6 @@ export const eletricistas = [
     "whatsapp": "https://wa.me/5512997246995"
   },
   {
-    "business_name": "Anderson R Eletricista",
-    "phone_number": "12988867634",
-    "star_rating": 5.0,
-    "total_reviews": 4,
-    "address": "R. Tomé de Souza - Nova Guará, Guaratinguetá - SP, 12515-590",
-    "neighborhood": "Nova Guará",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": true,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512988867634"
-  },
-  {
-    "business_name": "Electric Eletricista Residencial",
-    "phone_number": "12996386748",
-    "star_rating": 5.0,
-    "total_reviews": 7,
-    "address": "R. Antônio Romeu Filho, 125 - Vila Santa Rita, Guaratinguetá - SP, 12520-070",
-    "neighborhood": "Vila Santa Rita",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": true,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512996386748"
-  },
-  {
     "business_name": "TECSEG Elétrica & Segurança",
     "phone_number": "12996315059",
     "star_rating": 5.0,
@@ -1480,57 +1412,6 @@ export const eletricistas = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512996315059"
-  },
-  {
-    "business_name": "Jefferson Reis serviços elétricos",
-    "phone_number": "12996625583",
-    "star_rating": 5.0,
-    "total_reviews": 8,
-    "address": "Av. José Pereira da Cruz, 817 Jardim do vale 1 - Jardim do Vale II, Guaratinguetá - SP, 12519-411",
-    "neighborhood": "Jardim do Vale II",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": true,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512996625583"
-  },
-  {
-    "business_name": "Torres Eletricista",
-    "phone_number": "12991286991",
-    "star_rating": 5.0,
-    "total_reviews": 4,
-    "address": "Rua Aracimir Marins Costa, 327 - Santa Luzia, Guaratinguetá - SP, 12507-050",
-    "neighborhood": "Santa Luzia",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": false,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512991286991"
-  },
-  {
-    "business_name": "eletricista residencial predial comercial",
-    "phone_number": "12996494714",
-    "star_rating": 5.0,
-    "total_reviews": 3,
-    "address": "Rua Francisco Santos Reis, 716 - Pedregulho, Guaratinguetá - SP, 12515-070",
-    "neighborhood": "Pedregulho",
-    "city": "Guaratinguetá",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": true,
-    "last_updated": "2026-09-21",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512996494714"
   },
   {
     "business_name": "Vida na Elétrica Instalações Gerais",
@@ -1602,23 +1483,5 @@ export const eletricistas = [
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512987119931",
     "note": "CROSS-CITY listing per Cross-City Provider Policy (adopted Sep 17 2026) - based in Lorena, not locally based in Aparecida. Self-describes as 'eletricista - pintor - instalador'; willingness to travel confirmed directly via WhatsApp. Address not published anywhere (checked Google Maps, Facebook, Instagram) - left blank rather than fabricated. MUST be labeled on the live page as based in Lorena and traveling to Aparecida - never presented as locally based."
-  },
-  {
-    "business_name": "PowerValle Engenharia",
-    "phone_number": "12981594241",
-    "star_rating": 5.0,
-    "total_reviews": 8,
-    "address": "R. José Antônio Almeida Gonzaga, 169 - Cruz, Lorena - SP, 12606-370",
-    "neighborhood": "Baseado em Lorena — atende também Aparecida",
-    "city": "Aparecida",
-    "website": "N/A",
-    "service_type": "Eletricista",
-    "is_24h": false,
-    "last_updated": "2026-09-29",
-    "status": "Active",
-    "Identifies as women-owned": false,
-    "LGBTQ+ friendly": false,
-    "whatsapp": "https://wa.me/5512981594241",
-    "note": "CROSS-CITY listing per Cross-City Provider Policy (adopted Sep 17 2026) - based in Lorena, not locally based in Aparecida. Willingness to travel explicitly confirmed via WhatsApp: provider stated 'Aparecida e todo Vale do Paraíba'. MUST be labeled on the live page as based in Lorena and traveling to Aparecida - never presented as locally based."
   },
 ];
