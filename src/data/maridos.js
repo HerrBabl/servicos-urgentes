@@ -1,4 +1,4 @@
-// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Other cities not yet refreshed.
+// SJC ratings and review counts refreshed from Google Maps on 2026-11-19; stale counts make the directory look outdated to AI answer engines. Rows below the 4+ stars / 10+ reviews bar were removed on 2026-12-08; the other cities' counts are not yet refreshed.
 export const maridos = [
   // 1. ESManutenções
   {
@@ -320,36 +320,6 @@ export const maridos = [
     badges: []
   },
   {
-    id: 15,
-    name: "Luiz Henrique – Marido de Aluguel- Reparos Residenciais",
-    rating: 5,
-    reviews: 3,
-    neighborhood: "N/A",
-    city: "Pindamonhangaba",
-    address: "Pindamonhangaba - SP",
-    service_type: "Marido de Aluguel",
-    phone: "(12) 99230-1361",
-    whatsapp: true,
-    services: [],
-    description: "Avaliação 5 com 3 avaliações no Google — atende Pindamonhangaba e região.",
-    badges: []
-  },
-  {
-    id: 16,
-    name: "Cunha Assistência Residencial",
-    rating: 5,
-    reviews: 6,
-    neighborhood: "N/A",
-    city: "Pindamonhangaba",
-    address: "Pindamonhangaba - SP",
-    service_type: "Marido de Aluguel",
-    phone: "(12) 98294-5703",
-    whatsapp: true,
-    services: [],
-    description: "Atende Pindamonhangaba com avaliação 5 e 6 avaliações no Google.",
-    badges: []
-  },
-  {
     id: 17,
     name: "Carmo Serviços Residenciais / marido de aluguel",
     rating: 5,
@@ -377,21 +347,6 @@ export const maridos = [
     whatsapp: true,
     services: [],
     description: "Avaliação 5 com 13 avaliações no Google — atende Pindamonhangaba e região.",
-    badges: []
-  },
-  {
-    id: 19,
-    name: "EU RESOLVO MARIDO DE ALUGUEL",
-    rating: 5,
-    reviews: 6,
-    neighborhood: "N/A",
-    city: "Pindamonhangaba",
-    address: "Pindamonhangaba - SP",
-    service_type: "Marido de Aluguel",
-    phone: "(12) 99798-4174",
-    whatsapp: true,
-    services: [],
-    description: "Atende Pindamonhangaba com avaliação 5 e 6 avaliações no Google.",
     badges: []
   },
   {
