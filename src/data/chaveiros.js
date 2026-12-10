@@ -1382,6 +1382,24 @@ export const chaveiros = [
     "note": "Hardware/locksmith supply store with locksmith services - one negative review re: no invoice issued; included as it has genuine locksmith category tag and strong review count"
   },
   {
+    "business_name": "Chaveiro Caique 24H",
+    "phone_number": "12981530918",
+    "star_rating": 4.5,
+    "total_reviews": 51,
+    "address": "Alameda Prof - Alameda Durvalina Ferraz Coutinho de Castro, 552 - Parque das Rodovias, Lorena - SP, 12605-475",
+    "neighborhood": "Baseado em Lorena — atende também Guaratinguetá",
+    "city": "Guaratinguetá",
+    "website": "N/A",
+    "service_type": "Chaveiro",
+    "is_24h": true,
+    "last_updated": "2026-12-10",
+    "status": "Active",
+    "Identifies as women-owned": false,
+    "LGBTQ+ friendly": false,
+    "whatsapp": "https://wa.me/5512981530918",
+    "note": "CROSS-CITY listing per Cross-City Provider Policy (adopted Sep 17 2026) - based in Lorena, not locally based in Guaratinguetá. Confirmed via WhatsApp in Dec 2026: he serves Guaratinguetá (nights and Sundays included) and Aparecida, arrives in 15-30 min, and agreed to be listed. is_24h per Google Maps (open 24h daily). One Google review says he advertises 24h but didn't answer; night responsiveness has not been tested. MUST be labeled on the live page as based in Lorena and traveling to Guaratinguetá - never presented as locally based."
+  },
+  {
     "business_name": "Chaveiro Ponte Alta",
     "phone_number": "12997067335",
     "star_rating": 4.9,
@@ -1397,5 +1415,23 @@ export const chaveiros = [
     "Identifies as women-owned": false,
     "LGBTQ+ friendly": false,
     "whatsapp": "https://wa.me/5512997067335"
+  },
+  {
+    "business_name": "Chaveiro Caique 24H",
+    "phone_number": "12981530918",
+    "star_rating": 4.5,
+    "total_reviews": 51,
+    "address": "Alameda Prof - Alameda Durvalina Ferraz Coutinho de Castro, 552 - Parque das Rodovias, Lorena - SP, 12605-475",
+    "neighborhood": "Baseado em Lorena — atende também Aparecida",
+    "city": "Aparecida",
+    "website": "N/A",
+    "service_type": "Chaveiro",
+    "is_24h": true,
+    "last_updated": "2026-12-10",
+    "status": "Active",
+    "Identifies as women-owned": false,
+    "LGBTQ+ friendly": false,
+    "whatsapp": "https://wa.me/5512981530918",
+    "note": "CROSS-CITY listing per Cross-City Provider Policy (adopted Sep 17 2026) - based in Lorena, not locally based in Aparecida. Confirmed via WhatsApp in Dec 2026: he serves Guaratinguetá (nights and Sundays included) and Aparecida, arrives in 15-30 min, and agreed to be listed. is_24h per Google Maps (open 24h daily). One Google review says he advertises 24h but didn't answer; night responsiveness has not been tested. MUST be labeled on the live page as based in Lorena and traveling to Aparecida - never presented as locally based."
   },
 ];
